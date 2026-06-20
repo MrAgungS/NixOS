@@ -1,0 +1,4 @@
+/modules/git.nix
+result
+result-*
+.direnv/
